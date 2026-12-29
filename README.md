@@ -1,10 +1,16 @@
 # atlas-059-glassvoice
 
-3D physical vocal tract + 3.5M-param neural motor net (`crates/chimera-plugin/`)
+**Glass syllable** · Layer vowel resonators with an octave ring.
+
+![Atlas 059 Glass syllable CLAP editor with Mouth, Tension, Vibrato and Crystal controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [nicholaslocascio/glassvoice](https://github.com/nicholaslocascio/glassvoice) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 3D physical vocal tract + 3.5M-param neural motor net (`crates/chimera-plugin/`)
 
 ## Download (Linux & macOS CLAP)
 
